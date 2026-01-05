@@ -33,6 +33,7 @@ test-*.html
 # Documentation (optional - keep if you want)
 *.md
 !README.md
+!DEPLOYMENT_GUIDE.md
 
 # Node modules (if any)
 node_modules/
